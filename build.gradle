@@ -1,0 +1,65 @@
+plugins {
+    id 'java'
+    id 'net.serenity-bdd.serenity-gradle-plugin' version '5.4.1'
+}
+
+group = 'com.bonbonite.automation'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+dependencies {
+
+    // JUnit 6 - Versionamiento centralizado
+    testImplementation platform('org.junit:junit-bom:6.1.3')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'org.junit.platform:junit-platform-suite'
+
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+
+
+    // Serenity BDD
+    testImplementation 'net.serenity-bdd:serenity-core:5.4.1'
+    testImplementation 'net.serenity-bdd:serenity-junit5:5.4.1'
+    testImplementation 'net.serenity-bdd:serenity-cucumber:5.4.1'
+
+    // Screenplay
+    testImplementation 'net.serenity-bdd:serenity-screenplay:5.4.1'
+    testImplementation 'net.serenity-bdd:serenity-screenplay-webdriver:5.4.1'
+    testImplementation 'net.serenity-bdd:serenity-ensure:5.4.1'
+
+    // Cucumber + Gherkin
+    testImplementation 'io.cucumber:cucumber-java:8.0.4'
+    testImplementation 'io.cucumber:cucumber-junit-platform-engine:8.0.4'
+    testImplementation 'io.cucumber:datatable:8.0.4'
+    // Assertions
+    testImplementation 'org.assertj:assertj-core:3.27.7'
+
+    // Logging
+    testRuntimeOnly 'org.slf4j:slf4j-simple:2.0.17'
+}
+
+test {
+    useJUnitPlatform()
+
+    systemProperties System.properties.findAll {
+        key, value -> key.toString().startsWith('cucumber.')
+    }
+
+    testLogging {
+        events = ['passed', 'skipped', 'failed']
+        exceptionFormat = 'full'
+        showStandardStreams = true
+    }
+
+    finalizedBy 'aggregate'
+}

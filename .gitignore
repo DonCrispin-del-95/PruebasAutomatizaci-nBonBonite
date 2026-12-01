@@ -1,0 +1,5 @@
+config/local.properties
+.env
+*.log
+.idea/
+target/
