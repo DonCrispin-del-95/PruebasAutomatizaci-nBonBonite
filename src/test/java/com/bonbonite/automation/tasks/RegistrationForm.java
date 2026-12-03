@@ -2,7 +2,6 @@
 package com.bonbonite.automation.tasks;
 
 import com.bonbonite.automation.models.RegisterInformation;
-import com.bonbonite.automation.userinterfaces.LoginPage;
 import com.bonbonite.automation.userinterfaces.RegistrationPage;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Task;
@@ -27,16 +26,7 @@ public class RegistrationForm implements Task {
 
     @Override
     public <T extends Actor> void performAs(T actor) {
-
         actor.attemptsTo(
-
-                WaitUntil.the(
-                        LoginPage.IDENTIFICATION_NUMBER,
-                        WebElementStateMatchers.isVisible()
-                ).forNoMoreThan(10).seconds(),
-
-                Click.on(RegistrationPage.REGISTRATION_BUTTON),
-
                 WaitUntil.the(
                         RegistrationPage.USER_ID,
                         WebElementStateMatchers.isVisible()
@@ -61,6 +51,11 @@ public class RegistrationForm implements Task {
                         .into(RegistrationPage.CONFIRM_PASSWORD),
 
                 Click.on(RegistrationPage.PRIVACY_POLICY),
+
+                WaitUntil.the(
+                        RegistrationPage.REGISTER_BUTTON,
+                        WebElementStateMatchers.isEnabled()
+                ).forNoMoreThan(10).seconds(),
 
                 Click.on(RegistrationPage.REGISTER_BUTTON)
         );

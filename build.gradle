@@ -41,6 +41,9 @@ dependencies {
     testImplementation 'io.cucumber:cucumber-java:8.0.4'
     testImplementation 'io.cucumber:cucumber-junit-platform-engine:8.0.4'
     testImplementation 'io.cucumber:datatable:8.0.4'
+
+    testImplementation 'com.fasterxml.jackson.core:jackson-databind:2.20.1'
+
     // Assertions
     testImplementation 'org.assertj:assertj-core:3.27.7'
 
@@ -48,11 +51,18 @@ dependencies {
     testRuntimeOnly 'org.slf4j:slf4j-simple:2.0.17'
 }
 
+
 test {
     useJUnitPlatform()
 
-    systemProperties System.properties.findAll {
-        key, value -> key.toString().startsWith('cucumber.')
+    systemProperties System.properties.findAll { key, value ->
+        key.toString().startsWith('cucumber.')
+    }
+
+    def cucumberTags = project.findProperty('cucumber.filter.tags')
+
+    if (cucumberTags) {
+        systemProperty 'cucumber.filter.tags', cucumberTags
     }
 
     testLogging {

@@ -3,6 +3,7 @@ package com.bonbonite.automation.questions;
 
 import com.bonbonite.automation.userinterfaces.AccountPage;
 import com.bonbonite.automation.userinterfaces.LoginPage;
+import com.bonbonite.automation.utils.TestResults;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Question;
 import net.serenitybdd.screenplay.abilities.BrowseTheWeb;
@@ -14,7 +15,11 @@ import java.time.Duration;
 
 public class LoginResult implements Question<String> {
 
-    private static final int WAIT_TIMEOUT_SECONDS = 10;
+    private static final Duration WAIT_TIMEOUT =
+            Duration.ofSeconds(10);
+
+    private LoginResult() {
+    }
 
     public static LoginResult value() {
         return new LoginResult();
@@ -27,7 +32,7 @@ public class LoginResult implements Question<String> {
 
         WebDriverWait wait = new WebDriverWait(
                 driver,
-                Duration.ofSeconds(WAIT_TIMEOUT_SECONDS)
+                WAIT_TIMEOUT
         );
 
         wait.until(ExpectedConditions.or(
@@ -40,11 +45,11 @@ public class LoginResult implements Question<String> {
         ));
 
         if (AccountPage.WELCOME_MESSAGE.resolveFor(actor).isVisible()) {
-            return "ACCESO_EXITOSO";
+            return TestResults.ACCESS_SUCCESSFUL;
         }
 
         if (LoginPage.INVALID_CREDENTIALS_MESSAGE.resolveFor(actor).isVisible()) {
-            return "CREDENCIALES_INVALIDAS";
+            return TestResults.INVALID_CREDENTIALS;
         }
 
         throw new AssertionError(

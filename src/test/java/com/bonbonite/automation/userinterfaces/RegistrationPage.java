@@ -1,10 +1,14 @@
 
+
 package com.bonbonite.automation.userinterfaces;
 
 import net.serenitybdd.screenplay.targets.Target;
 import org.openqa.selenium.By;
 
-public class RegistrationPage {
+public final class RegistrationPage {
+
+    private RegistrationPage() {
+    }
 
     public static final Target REGISTRATION_BUTTON =
             Target.the("botón para abrir el formulario de registro")

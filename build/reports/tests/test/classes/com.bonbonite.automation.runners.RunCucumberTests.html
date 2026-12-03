@@ -23,7 +23,7 @@
 <tr>
 <td>
 <div class="infoBox" id="tests">
-<div class="counter">4</div>
+<div class="counter">5</div>
 <p>tests</p>
 </div>
 </td>
@@ -35,13 +35,13 @@
 </td>
 <td>
 <div class="infoBox" id="ignored">
-<div class="counter">1</div>
+<div class="counter">4</div>
 <p>ignored</p>
 </div>
 </td>
 <td>
 <div class="infoBox" id="duration">
-<div class="counter">31.735s</div>
+<div class="counter">15.005s</div>
 <p>duration</p>
 </div>
 </td>
@@ -73,6 +73,18 @@
 <div class="tab">
 <h2>Ignored tests</h2>
 <div class="test">
+<a name="Example #1.1"></a>
+<h3 class="skipped">Example #1.1</h3>
+</div>
+<div class="test">
+<a name="Example #2.1"></a>
+<h3 class="skipped">Example #2.1</h3>
+</div>
+<div class="test">
+<a name="Example #2.2"></a>
+<h3 class="skipped">Example #2.2</h3>
+</div>
+<div class="test">
 <a name="Register a new user"></a>
 <h3 class="skipped">Register a new user</h3>
 </div>
@@ -88,24 +100,29 @@
 </tr>
 </thead>
 <tr>
-<td class="success">Example #1.1</td>
-<td class="success">14.127s</td>
-<td class="success">passed</td>
+<td class="skipped">Example #1.1</td>
+<td class="skipped">-</td>
+<td class="skipped">ignored</td>
 </tr>
 <tr>
-<td class="success">Example #2.1</td>
-<td class="success">9.543s</td>
-<td class="success">passed</td>
+<td class="skipped">Example #2.1</td>
+<td class="skipped">-</td>
+<td class="skipped">ignored</td>
 </tr>
 <tr>
-<td class="success">Example #2.2</td>
-<td class="success">8.063s</td>
-<td class="success">passed</td>
+<td class="skipped">Example #2.2</td>
+<td class="skipped">-</td>
+<td class="skipped">ignored</td>
 </tr>
 <tr>
 <td class="skipped">Register a new user</td>
 <td class="skipped">-</td>
 <td class="skipped">ignored</td>
+</tr>
+<tr>
+<td class="success">Successful product purchase</td>
+<td class="success">15.004s</td>
+<td class="success">passed</td>
 </tr>
 </table>
 </div>
@@ -130,17 +147,10 @@
 -------------------------------------------------------------------------------------
 
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - Test Suite Started: Login in Bon Bonite
+[Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - Test Suite Started: Purchase a product
 [Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Starting Chrome driver instance with capabilities:
 [Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Capabilities {acceptInsecureCerts: false, browserName: chrome, goog:chromeOptions: {args: [remote-allow-origins=*], extensions: []}}
-dic 01, 2026 1:40:34 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 157
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Starting Chrome driver instance with capabilities:
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Capabilities {acceptInsecureCerts: false, browserName: chrome, goog:chromeOptions: {args: [remote-allow-origins=*], extensions: []}}
-dic 01, 2026 1:40:47 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 157
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Starting Chrome driver instance with capabilities:
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Capabilities {acceptInsecureCerts: false, browserName: chrome, goog:chromeOptions: {args: [remote-allow-origins=*], extensions: []}}
-dic 01, 2026 1:40:57 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+dic 02, 2026 10:46:17 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 157
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - Test Suite Started: The user will register at Bon-Bonite
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - 
@@ -149,7 +159,7 @@ ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the cl
    | |   | _|  \__ \   | |     \__ \   | |    / _ \  |   /   | |   | _|  | |) |
    |_|   |___| |___/   |_|     |___/   |_|   /_/ \_\ |_|_\   |_|   |___| |___/ 
 
-Doing Login with different credentials(login-in-bon-bonite;doing-login-with-different-credentials)
+Successful product purchase(purchase-a-product;successful-product-purchase)
 --------------------------------------------------------------------------------
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - 
   _____   ___   ___   _____     ___     _     ___   ___   ___   ___  
@@ -157,15 +167,7 @@ Doing Login with different credentials(login-in-bon-bonite;doing-login-with-diff
    | |   | _|  \__ \   | |     |  _/  / _ \  \__ \ \__ \ | _|  | |) |
    |_|   |___| |___/   |_|     |_|   /_/ \_\ |___/ |___/ |___| |___/ 
 
-Doing Login with different credentials
-----------------------------------------------------------------------
-[Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - 
-  _____   ___   ___   _____     ___     _     ___   ___   ___   ___  
- |_   _| | __| / __| |_   _|   | _ \   /_\   / __| / __| | __| |   \ 
-   | |   | _|  \__ \   | |     |  _/  / _ \  \__ \ \__ \ | _|  | |) |
-   |_|   |___| |___/   |_|     |_|   /_/ \_\ |___/ |___/ |___| |___/ 
-
-Doing Login with different credentials
+Successful product purchase
 ----------------------------------------------------------------------
 </pre>
 </span>
@@ -178,7 +180,7 @@ Doing Login with different credentials
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 8.14.4</a> at 1/12/2026, 1:41:05 a. m.</p>
+<a href="https://www.gradle.org">Gradle 8.14.4</a> at 2/12/2026, 10:46:31 p. m.</p>
 </div>
 </div>
 </body>

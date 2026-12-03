@@ -1,0 +1,13 @@
+
+{
+  "purchase": {
+    "authentication": {
+      "identificationAlias": "CEDULA_VALIDA",
+      "passwordAlias": "PASSWORD_VALIDA"
+    },
+    "product": {
+      "name": "PRODUCTO_POR_DEFINIR",
+      "quantity": 1
+    }
+  }
+}

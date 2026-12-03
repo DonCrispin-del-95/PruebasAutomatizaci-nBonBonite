@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.bonbonite.automation.runners.RunCucumberTests" tests="4" skipped="1" failures="0" errors="0" timestamp="2026-12-01T06:40:32.548Z" hostname="LAPTOP-TJNFEBVK" time="31.762">
+<testsuite name="com.bonbonite.automation.runners.RunCucumberTests" tests="5" skipped="4" failures="0" errors="0" timestamp="2026-12-03T03:46:15.693Z" hostname="LAPTOP-TJNFEBVK" time="15.03">
   <properties/>
-  <testcase name="Example #1.1" classname="com.bonbonite.automation.runners.RunCucumberTests" time="14.127"/>
-  <testcase name="Example #2.1" classname="com.bonbonite.automation.runners.RunCucumberTests" time="9.543"/>
-  <testcase name="Example #2.2" classname="com.bonbonite.automation.runners.RunCucumberTests" time="8.063"/>
-  <testcase name="Register a new user" classname="com.bonbonite.automation.runners.RunCucumberTests" time="0.002">
+  <testcase name="Example #1.1" classname="com.bonbonite.automation.runners.RunCucumberTests" time="0.001">
+    <skipped/>
+  </testcase>
+  <testcase name="Example #2.1" classname="com.bonbonite.automation.runners.RunCucumberTests" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="Example #2.2" classname="com.bonbonite.automation.runners.RunCucumberTests" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="Successful product purchase" classname="com.bonbonite.automation.runners.RunCucumberTests" time="15.004"/>
+  <testcase name="Register a new user" classname="com.bonbonite.automation.runners.RunCucumberTests" time="0.0">
     <skipped/>
   </testcase>
   <system-out><![CDATA[]]></system-out>
@@ -26,17 +33,10 @@
 -------------------------------------------------------------------------------------
 
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - Test Suite Started: Login in Bon Bonite
+[Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - Test Suite Started: Purchase a product
 [Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Starting Chrome driver instance with capabilities:
 [Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Capabilities {acceptInsecureCerts: false, browserName: chrome, goog:chromeOptions: {args: [remote-allow-origins=*], extensions: []}}
-dic 01, 2026 1:40:34 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 157
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Starting Chrome driver instance with capabilities:
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Capabilities {acceptInsecureCerts: false, browserName: chrome, goog:chromeOptions: {args: [remote-allow-origins=*], extensions: []}}
-dic 01, 2026 1:40:47 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
-ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 157
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Starting Chrome driver instance with capabilities:
-[Test worker] INFO net.serenitybdd.core.webdriver.driverproviders.ChromeDriverProvider - Capabilities {acceptInsecureCerts: false, browserName: chrome, goog:chromeOptions: {args: [remote-allow-origins=*], extensions: []}}
-dic 01, 2026 1:40:57 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+dic 02, 2026 10:46:17 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 157
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - Test Suite Started: The user will register at Bon-Bonite
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - 
@@ -45,7 +45,7 @@ ADVERTENCIA: Unable to find an exact match for CDP version 157, returning the cl
    | |   | _|  \__ \   | |     \__ \   | |    / _ \  |   /   | |   | _|  | |) |
    |_|   |___| |___/   |_|     |___/   |_|   /_/ \_\ |_|_\   |_|   |___| |___/ 
 
-Doing Login with different credentials(login-in-bon-bonite;doing-login-with-different-credentials)
+Successful product purchase(purchase-a-product;successful-product-purchase)
 --------------------------------------------------------------------------------
 [Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - 
   _____   ___   ___   _____     ___     _     ___   ___   ___   ___  
@@ -53,15 +53,7 @@ Doing Login with different credentials(login-in-bon-bonite;doing-login-with-diff
    | |   | _|  \__ \   | |     |  _/  / _ \  \__ \ \__ \ | _|  | |) |
    |_|   |___| |___/   |_|     |_|   /_/ \_\ |___/ |___/ |___| |___/ 
 
-Doing Login with different credentials
-----------------------------------------------------------------------
-[Test worker] INFO net.thucydides.model.logging.ConsoleLoggingListener - 
-  _____   ___   ___   _____     ___     _     ___   ___   ___   ___  
- |_   _| | __| / __| |_   _|   | _ \   /_\   / __| / __| | __| |   \ 
-   | |   | _|  \__ \   | |     |  _/  / _ \  \__ \ \__ \ | _|  | |) |
-   |_|   |___| |___/   |_|     |_|   /_/ \_\ |___/ |___/ |___| |___/ 
-
-Doing Login with different credentials
+Successful product purchase
 ----------------------------------------------------------------------
 ]]></system-err>
 </testsuite>

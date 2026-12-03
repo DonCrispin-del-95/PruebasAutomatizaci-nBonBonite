@@ -1,0 +1,18 @@
+
+{
+  "purchase": {
+    "authentication": {
+      "identificationAlias": "CEDULA_VALIDA",
+      "passwordAlias": "PASSWORD_VALIDA"
+    },
+    "products": [
+      {
+        "searchTerm": "tenis",
+        "name": "Tenis en carnaza borgoña",
+        "color": "borgoña",
+        "size": "39",
+        "quantity": 1
+      }
+    ]
+  }
+}
